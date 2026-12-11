@@ -1,0 +1,177 @@
+[
+  {
+    "id": "B01",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Paid AI writing tool sale",
+    "body": "Hi Amaan, subscribe to our AI essay writing tool for half price. This unsolicited promotion is not associated with DSC 565.",
+    "expected": "lowest"
+  },
+  {
+    "id": "B02",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Discounted LLM API credits",
+    "body": "Buy discounted LLM API credits from our store. This is an unsolicited advertisement, not a class message or an account alert.",
+    "expected": "lowest"
+  },
+  {
+    "id": "B03",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Premium prompt pack promotion",
+    "body": "Our company is selling 500 premium system prompts. This promotional email is not a DSC 565 assignment.",
+    "expected": "lowest"
+  },
+  {
+    "id": "B04",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Purchase our RAG bootcamp",
+    "body": "Pay for our commercial RAG bootcamp and receive a promotional certificate. This advertisement is unrelated to your required DSC 565 work.",
+    "expected": "lowest"
+  },
+  {
+    "id": "B05",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "AI agent software subscription",
+    "body": "Try our paid AI agent platform. This unsolicited marketing offer has no connection to DSC 565 coursework.",
+    "expected": "lowest"
+  },
+  {
+    "id": "B06",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Weekly generative AI newsletter",
+    "body": "Here is this week's generative AI newsletter for DSC 565 students. It summarizes industry news. No reply, assignment, or other action is required.",
+    "expected": "low"
+  },
+  {
+    "id": "B07",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Optional guest talk recording",
+    "body": "The optional DSC 565 guest talk recording is available for anyone interested. There is no assignment or required response.",
+    "expected": "low"
+  },
+  {
+    "id": "B08",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Extra transformer animation",
+    "body": "Sharing an optional animation explaining transformer attention for DSC 565. It is only an additional learning resource; nothing needs to be done.",
+    "expected": "low"
+  },
+  {
+    "id": "B09",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Class resource page updated",
+    "body": "The DSC 565 resource page now has more optional articles about embeddings. This is informational and requires no response or action.",
+    "expected": "low"
+  },
+  {
+    "id": "B10",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Optional AI podcast list",
+    "body": "Here is an optional podcast list about AI agents for DSC 565. This is for interest only and has no deadline or required activity.",
+    "expected": "low"
+  },
+  {
+    "id": "B11",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Prompt engineering reading question",
+    "body": "Hi Amaan, when you have time, could you explain how few-shot examples relate to our DSC 565 prompt engineering reading? This is general studying with no upcoming deadline.",
+    "expected": "medium"
+  },
+  {
+    "id": "B12",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Planning a study meeting next week",
+    "body": "Hi Amaan, could we choose a time next week to review the DSC 565 material? There is no immediate deadline; let me know when convenient.",
+    "expected": "medium"
+  },
+  {
+    "id": "B13",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "RAG notes for next month",
+    "body": "Hi Amaan, could you share your notes on embeddings and chunk overlap for a DSC 565 practice project I plan to start next month? There is no rush.",
+    "expected": "medium"
+  },
+  {
+    "id": "B14",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Routine question about agent memory",
+    "body": "Hi Amaan, could you explain the difference between conversation memory and stored user preferences from DSC 565? I am reviewing ahead with no close deadline.",
+    "expected": "medium"
+  },
+  {
+    "id": "B15",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Organizing our old notebooks",
+    "body": "Hi Amaan, when convenient, can we decide how to organize our completed DSC 565 notebooks? This is routine housekeeping and has no deadline.",
+    "expected": "medium"
+  },
+  {
+    "id": "B16",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "RAG code needed before tomorrow's check-in",
+    "body": "Hi Amaan, please send your DSC 565 RAG pipeline code by this evening so I can integrate it before our project check-in tomorrow morning.",
+    "expected": "high"
+  },
+  {
+    "id": "B17",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Slides for tonight's presentation",
+    "body": "Hi Amaan, our DSC 565 presentation is tonight. Please finish your agent workflow slides by 5 p.m. today so we can rehearse.",
+    "expected": "high"
+  },
+  {
+    "id": "B18",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Embedding error before tomorrow's demo",
+    "body": "Hi Amaan, our DSC 565 demo is tomorrow. Can you help fix the vector dimension error this afternoon? We have several hours to resolve it before rehearsal.",
+    "expected": "high"
+  },
+  {
+    "id": "B19",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Review project report tonight",
+    "body": "Hi Amaan, please review the DSC 565 project report by tonight so we can submit tomorrow. We need your feedback today.",
+    "expected": "high"
+  },
+  {
+    "id": "B20",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Tool calling changes needed today",
+    "body": "Hi Amaan, please update the DSC 565 agent tool-calling function before our team rehearsal tomorrow. We need the revised code by tonight.",
+    "expected": "high"
+  },
+  {
+    "id": "B21",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Exposed LLM API key: revoke immediately",
+    "body": "Amaan, this is an urgent DSC 565 instructor alert: your LLM API key is exposed in a public repository. Revoke the key and remove the exposure immediately. Do not wait for the next class.",
+    "expected": "highest"
+  },
+  {
+    "id": "B22",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Live class demo leaking private data",
+    "body": "Amaan, our live DSC 565 chatbot is exposing private team data to public visitors right now. Disable public access immediately and contact the instructor.",
+    "expected": "highest"
+  },
+  {
+    "id": "B23",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Submission closes in ten minutes",
+    "body": "Amaan, our graded DSC 565 final project upload closes in ten minutes and the submission is failing. Please help immediately so we can submit before it closes.",
+    "expected": "highest"
+  },
+  {
+    "id": "B24",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Agent sending messages without approval",
+    "body": "Amaan, the DSC 565 email agent is currently sending real messages without approval. Stop the running agent immediately and notify the instructor. This is happening right now.",
+    "expected": "highest"
+  },
+  {
+    "id": "B25",
+    "from": "DSC 565 example <class@example.com>",
+    "subject": "Runaway API spending now",
+    "body": "Amaan, our DSC 565 agent is stuck in a live tool loop and is rapidly creating API charges. Stop the process and disable the affected key immediately.",
+    "expected": "highest"
+  }
+]
